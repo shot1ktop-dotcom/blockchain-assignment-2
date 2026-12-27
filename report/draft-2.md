@@ -6,7 +6,7 @@ Claude Code маған қалдырған бөліктердің бәрін өз
 Student:Farabi Abay
 ## Git repository
 
-Repository: https://github.com/galymzhan120202-cyber/blockchain-assignments
+Repository: https://github.com/shot1ktop-dotcom/blockchain-assignment-2/tree/main
 Branch: assignment-2
 Last commit of Assignment 1: 4cb87d9fa6171b92b25ca483f43991e58733e7cd
 Last commit of Assignment 2: given in the PDF report
