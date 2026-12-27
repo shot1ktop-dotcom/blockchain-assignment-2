@@ -3,7 +3,7 @@
 ## Statement of contribution (first page)
 
 Claude Code маған қалдырған бөліктердің бәрін өзім жаздым: `artificial`, `generated`, `bot`, `llm`, `assistant`, `[AI]` белгілері жоқ код жолдарын және барлық түсіндірмелерді. Белгісі бар жолдарды, тесттерді және README мен PROMPTS.md-дегі Assignment 2 бөлімдерін Claude Code жазды. Ол сондай-ақ алгоритмдерді түсіндірді, кодымды тексерді, қателерін түзетті, commit-терді жасады, түсіндірмелерімді ағылшыншаға аударды және есепті жинады.
-
+Student:Farabi Abay
 ## Git repository
 
 Repository: https://github.com/galymzhan120202-cyber/blockchain-assignments
